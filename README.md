@@ -11,13 +11,13 @@
 > 灵感来自于 [@jacc's music-box](https://github.com/jacc/music-box)
 
 <!-- netease-box:start -->
-⏰ 上次更新时间：2026-11-02 01:09 UTC
+⏰ 上次更新时间：2026-11-09 01:20 UTC
 🎵 本周 Top 5：
 [爱因斯坦的脑袋] - 纪佳松
+[Pretty Girl Rock (Remix)] - Kanye West/Keri Hilson
 [有你不一样] - 卢广仲
 [你不要那样看着我的眼睛] - 蔡琴
-[光爱你就很忙了] - 曹格
-[白黑] - 纪佳松
+[天使的偏执] - 王心凌
 <!-- netease-box:end -->
 
 ## 🎒 前置工作
