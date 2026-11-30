@@ -11,13 +11,13 @@
 > 灵感来自于 [@jacc's music-box](https://github.com/jacc/music-box)
 
 <!-- netease-box:start -->
-⏰ 上次更新时间：2026-11-23 02:05 UTC
+⏰ 上次更新时间：2026-11-30 03:03 UTC
 🎵 本周 Top 5：
+[黑白画映] - 张学友
 [缝] - 纪佳松
-[Let Us Be The One] - Jan Curious
+[爱，很简单] - 陶喆
 [oh yeah?] - Steve Lacy
-[Energetic] - Wanna One
-[爱因斯坦的脑袋] - 纪佳松
+[天使的偏执] - 王心凌
 <!-- netease-box:end -->
 
 ## 🎒 前置工作
